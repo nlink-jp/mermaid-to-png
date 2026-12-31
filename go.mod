@@ -1,6 +1,6 @@
 module github.com/nlink-jp/mermaid-to-png
 
-go 1.26.2
+go 1.27.5
 
 require github.com/nlink-jp/mermaid-render v0.6.0
 
